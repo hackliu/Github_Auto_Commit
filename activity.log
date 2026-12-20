@@ -514,3 +514,4 @@
 [2026-12-19 16:56:19 UTC] logging rotation triggered — 14 files archived
 [2026-12-19 20:12:37 UTC] rate limiter counters reset
 [2026-12-20 15:12:03 UTC] garbage collection cycle done
+[2026-12-20 22:47:20 UTC] rate limit: 42 requests in last 60s
