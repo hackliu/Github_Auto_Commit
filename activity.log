@@ -513,3 +513,4 @@
 [2026-12-19 11:54:13 UTC] index rebuild finished successfully
 [2026-12-19 16:56:19 UTC] logging rotation triggered — 14 files archived
 [2026-12-19 20:12:37 UTC] rate limiter counters reset
+[2026-12-20 15:12:03 UTC] garbage collection cycle done
